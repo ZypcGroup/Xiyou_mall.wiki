@@ -7,4 +7,4 @@
 
 
 > 周大帅
-> 1. 
+> 1. 安装使用 react ，学习 jsx、webpack、eslint 
