@@ -10,3 +10,4 @@
 > 5. 持续集成：Strider(可选)
 > 6. 接口调试: postman(可选)
 > 7. 包管理器： yarn/npm
+> 8. 文档： jsDoc
