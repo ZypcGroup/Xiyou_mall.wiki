@@ -5,6 +5,7 @@
 ---
 > 郭大帅
 > 1. 项目初始创建与React基本概念    --2017.10.29
+> 2. 配置基本开发环境(react webpack node.js),查阅使用Ant Design Mobile of React UI框架    --2017.10.30
 
 ---
 
