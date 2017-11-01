@@ -13,3 +13,4 @@
 > 1. 安装使用 react ，学习 jsx、webpack、eslint --2017.10.29
 > 2. 编写 react demo，体会 virtual dom 单项数据绑定 jsx 编译工具 webpack 的工作原理，认识 antd react 实现
 > 3. jsdoc 的使用，继续完善 demo，使用 antd ，有时间的话看看数据结构。。。
+> 4. react 写顶栏（带搜索），写轮播 11.1
